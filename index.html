@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>DRUKREF03 GNSS Calculator</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>DRUKREF03 GNSS Coordinate Calculator</h1>
+
+<div class="info">
+
+<b>Excel Paste Format:</b><br>
+Point ID | Easting(E) | Northing(N) | MSL Height(H) | Ellipsoidal Height(h)
+
+<br><br>
+
+<b>Calculation:</b><br>
+
+Geoid Separation / Height Difference:
+<b>N = h - H</b>
+
+</div>
+
+
+<textarea id="inputData"
+placeholder="Paste Excel data here...">
+</textarea>
+
+
+<button onclick="calculate()">
+Calculate
+</button>
+
+
+<div class="tableBox">
+
+<table id="result">
+
+<tr>
+
+<th>Point ID</th>
+<th>Easting E</th>
+<th>Northing N</th>
+<th>MSL Height H</th>
+<th>Ellipsoidal h</th>
+<th>Geoid N</th>
+<th>Latitude DMS</th>
+<th>Longitude DMS</th>
+<th>Latitude DD</th>
+<th>Longitude DD</th>
+
+</tr>
+
+</table>
+
+</div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
